@@ -1,5 +1,64 @@
 [
   {
+    "id": "azure-JR7S-M18",
+    "provider": "azure",
+    "title": "Mitigated - Azure DNS experiencing issues primarily in West Europe",
+    "description": "Between 10:55 and 16:00 UTC on 14 December 2026, a subset of customers using Azure DNS, including Azure Private DNS zones, experienced intermittent DNS resolution failures and timeouts, primarily in the West Europe region. Some DNS queries timed out, while retried queries may have succeeded. Because multiple Azure services rely on DNS name resolution, customers may also have experienced connection failures, or increased latency when accessing dependent services.",
+    "severity": "minor",
+    "status": "resolved",
+    "startedAt": "2026-12-14T10:55:00.000Z",
+    "resolvedAt": "2026-12-14T16:00:00.000Z",
+    "durationMinutes": 305,
+    "affectedServices": [],
+    "updates": [
+      {
+        "timestamp": "2026-12-14T10:55:00.000Z",
+        "status": "update",
+        "message": "Customer impact began."
+      },
+      {
+        "timestamp": "2026-12-14T11:05:00.000Z",
+        "status": "update",
+        "message": "Our automated service monitoring detected a reduction in successful DNS responses and alerted our engineering teams."
+      },
+      {
+        "timestamp": "2026-12-14T11:52:00.000Z",
+        "status": "update",
+        "message": "Traffic for some dependent services were failed over from West Europe to North Europe to reduce impact for that service."
+      },
+      {
+        "timestamp": "2026-12-14T13:30:00.000Z",
+        "status": "update",
+        "message": "We further investigated the underlying causes for the DNS packets to be dropped within the resolver infrastructure serving West Europe."
+      },
+      {
+        "timestamp": "2026-12-14T14:00:00.000Z",
+        "status": "update",
+        "message": "We isolated an unhealthy DNS infrastructure from rotation. Additionally, we redirected additional DNS resolver traffic to healthy resolver infrastructure in nearby regions, validating service health and safety at each step. Customers began experiencing recovery steadily until full mitigation."
+      },
+      {
+        "timestamp": "2026-12-14T16:00:00.000Z",
+        "status": "update",
+        "message": "Customer impact was mitigated. Additional traffic management steps were taken to reduce load on the affected resolver infrastructure while dependent services confirmed recovery."
+      }
+    ],
+    "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
+  },
+  {
+    "id": "azure-YG6T-SK8",
+    "provider": "azure",
+    "title": "Mitigated - Azure Storage experiencing issues across multiple regions",
+    "description": "Mitigated - Azure Storage experiencing issues across multiple regions",
+    "severity": "minor",
+    "status": "resolved",
+    "startedAt": "2026-12-14T04:30:00.000Z",
+    "resolvedAt": null,
+    "durationMinutes": null,
+    "affectedServices": [],
+    "updates": [],
+    "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
+  },
+  {
     "id": "azure-7Q30-010",
     "provider": "azure",
     "title": "Post Incident Review (PIR) – Network Connectivity – Gateway service degradation in multiple regions",
