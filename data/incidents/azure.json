@@ -47,14 +47,20 @@
   {
     "id": "azure-YG6T-SK8",
     "provider": "azure",
-    "title": "Mitigated - Azure Storage experiencing issues across multiple regions",
-    "description": "Between approximately 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure regions experienced failures that resulted in some storage resources becoming unavailable. Affected customers experienced failed storage operations, increased latency, and intermittent availability. Other Azure services that depend on the impacted storage infrastructure, including virtual machines and database services, also experienced disruption.",
+    "title": "Preliminary Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
+    "description": "Between 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by 11:55 UTC on 14 December. Customer data durability was not at risk. The incident affected access to data, and requests retried after recovery completed successfully.",
     "severity": "critical",
     "status": "resolved",
     "startedAt": "2026-12-14T04:30:00.000Z",
     "resolvedAt": null,
     "durationMinutes": null,
-    "affectedServices": [],
+    "affectedServices": [
+      {
+        "serviceName": "Azure Storage and dependent services",
+        "category": "other",
+        "regions": []
+      }
+    ],
     "updates": [],
     "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
   },
