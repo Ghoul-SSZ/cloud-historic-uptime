@@ -1,5 +1,54 @@
 [
   {
+    "id": "azure-YG6T-SK8",
+    "provider": "azure",
+    "title": "Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
+    "description": "Between 17:20 UTC on 13 December and 11:55 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by 11:55 UTC on 14 December. Customer data durability was not at risk. The incident affected access to data, and requests retried after recovery completed successfully.",
+    "severity": "critical",
+    "status": "resolved",
+    "startedAt": "2026-12-14T11:55:00.000Z",
+    "resolvedAt": null,
+    "durationMinutes": null,
+    "affectedServices": [
+      {
+        "serviceName": "Azure Storage and dependent services",
+        "category": "other",
+        "regions": [
+          "Central US",
+          "East US",
+          "East US 2",
+          "North Central US",
+          "South Central US",
+          "West Central US",
+          "West US",
+          "West US 2",
+          "West US 3",
+          "Australia East",
+          "Australia Southeast",
+          "East Asia",
+          "Japan East",
+          "Japan West",
+          "Southeast Asia",
+          "France Central",
+          "France South",
+          "Germany North",
+          "Germany West Central",
+          "North Europe",
+          "UK South",
+          "UK West",
+          "West Europe",
+          "Brazil South",
+          "Canada Central",
+          "Canada East",
+          "Korea Central",
+          "Korea South"
+        ]
+      }
+    ],
+    "updates": [],
+    "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
+  },
+  {
     "id": "azure-JR7S-M18",
     "provider": "azure",
     "title": "Post Incident Review (PIR) – Azure DNS – Resolution failures and timeouts for multiple services in West Europe",
@@ -60,26 +109,6 @@
         "message": "Resolver health signals returned to normal, confirming mitigation."
       }
     ],
-    "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
-  },
-  {
-    "id": "azure-YG6T-SK8",
-    "provider": "azure",
-    "title": "Preliminary Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
-    "description": "Between 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by 11:55 UTC on 14 December. Customer data durability was not at risk. The incident affected access to data, and requests retried after recovery completed successfully.",
-    "severity": "critical",
-    "status": "resolved",
-    "startedAt": "2026-12-14T04:30:00.000Z",
-    "resolvedAt": null,
-    "durationMinutes": null,
-    "affectedServices": [
-      {
-        "serviceName": "Azure Storage and dependent services",
-        "category": "other",
-        "regions": []
-      }
-    ],
-    "updates": [],
     "sourceUrl": "https://azure.status.microsoft/en-us/status/history/"
   },
   {
